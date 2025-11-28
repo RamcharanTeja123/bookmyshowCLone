@@ -1,0 +1,412 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px
+}
+
+.first-header {
+    display: flex;
+    align-items: center;
+    margin-left: 140px;
+    margin-bottom: 1px;
+}
+
+.bookmy-image {
+    width: 100px;
+    height: 65px;
+    margin-right: 35px;
+}
+
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 300px;
+}
+
+.hamburger-menu {
+    width: 55px;
+    height: 25px;
+}
+
+.search-image {
+    width: 30px;
+    height: 18px;
+    padding-top: 0px;
+
+}
+
+.searchbar {
+    width: 550px;
+    height: 30px;
+    font-size: 15px;
+    padding-left: 25px;
+    border: 1px solid rgb(186, 185, 185);
+    border-radius: 3px;
+}
+
+.signbutton {
+    height: 30px;
+    width: 80px;
+    font-size: 15px;
+    background-color: rgb(186, 61, 61);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-size: 13px;
+    margin-left: 20px;
+}
+
+.atp {
+    font-size: 15px;
+    margin-right: 20px;
+}
+
+.about-header {
+    background-color: rgba(228, 227, 227, 0.619);
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
+
+.second-header {
+    display: flex;
+    align-items: center;
+
+}
+
+.left-part {
+    display: flex;
+    align-items: center;
+    margin-left: 130px;
+    gap: 18px;
+    font-size: 14px;
+}
+
+.right-part {
+    display: flex;
+    align-items: center;
+    margin-left: 630px;
+    gap: 18px;
+    font-size: 12px;
+}
+
+.linksofbook {
+    text-decoration: none;
+    color: black;
+
+}
+
+.scrolling-images {
+    display: flex;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 5px;
+    background-color: rgba(247, 247, 247, 0.737);
+    overflow-x: hidden;
+}
+
+.scrolling-images img {
+    padding: 10px;
+    border-radius: 20px;
+    flex-shrink: 0;
+    animation: scroll 10s linear infinite;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-300%);
+    }
+}
+
+.recommend {
+    font-size: 25px;
+    font-weight: bold;
+   padding-top: 60px;
+    margin: left 10px;
+    margin-bottom: 8px;
+}
+
+.script-image {
+    width: 222.4px;
+    height: 378.8px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.movie-title {
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+.movie-type {
+    color: gray;
+}
+
+.image-div {
+    border-radius: 15px;
+}
+
+.recommended-class {
+    display: flex;
+}
+
+.myshow-image {
+    width: 1300px;
+}
+
+.myshow {
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+
+.live-events {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+.events {
+    display: flex;
+}
+
+.event-image {
+    width: 220px;
+    height: 220px;
+    margin-left: 10px;
+    border-radius: 7px;
+    margin-bottom: 70px;
+    cursor: pointer;
+}
+
+.bluespot {
+    background-color: rgb(43, 49, 72);
+    height: 660px;
+    margin-bottom: 70px;
+}
+
+.preimere {
+    margin-top: 20px;
+    width: 1300px;
+    margin-left: 20px;
+    cursor: pointer
+}
+
+.pretext {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 17px;
+    margin-left: 15px;
+}
+
+.pre-updates {
+    font-size: 17px;
+    color: white;
+    margin-left: 15px;
+}
+
+.premiere-image {
+    width: 222.4px;
+    height: 340.8px;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.premiere-name {
+    color: white;
+    font-size: 20px;
+}
+
+.blue-premiere {
+    margin-left: 15px;
+    margin-top: 5px;
+}
+
+.premiere-language {
+    color: white;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.music-image {
+    width: 222.4px;
+    height: 378.8px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.music {
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.music-title {
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+.music-place {
+    color: gray;
+    margin-top: 5px;
+}
+.about-music{
+    margin-bottom: 60px;
+}
+.sport{
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.sport-image {
+    width: 222.4px;
+    height: 378.8px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.sport-title {
+    margin-top: 5px;
+    font-size: 20px;
+}
+.sport-place {
+    color: gray;
+    margin-top: 5px;
+}
+.about-sports{
+    margin-bottom: 60px;
+}
+.mainbody{
+    margin-left: 20px;
+    background-color: rgb(233, 238, 242);
+    margin: 0px;
+    padding: 0px
+  
+}
+.movie-header{
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 10px;
+}   
+.search-box{
+  background-color: white;
+  display: inline-block;
+  padding:10px 40px 10px 15px;
+  margin-right:20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.name-search{
+  color:rgb(201, 54, 54);
+  font-weight: bold; 
+}
+.footer-top{
+  margin-top: 30px;
+  background-color: rgb(49, 48, 53);
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+}
+.exp-ask{
+  display: flex;
+  align-items: center;
+  padding-top:20px;
+  padding-bottom: 20px;
+}
+.list-show{
+  font-weight: bold;
+  margin-left:15px;
+  margin-right: 15px;
+}
+.bookshow{
+  padding:5px 10px;
+  background-color: rgb(255, 78, 78);
+  text-decoration: none;
+  color: white;
+  justify-content: flex-end;
+}
+.ask-exp{
+  flex-grow: 1;
+}
+.subscribe-news{
+  background-color: rgb(64, 64, 67);
+  padding-top:15px;
+  padding-bottom: 15px;
+}
+.image-customer{
+  width:50px;
+  height:50px;
+  border-radius: 30px;
+}
+.c-info{
+  font-size: 13px;
+  padding-top:10px;
+}
+.customer{
+  display: flex;
+  flex-direction: column;
+  margin-left:30px;
+  align-items: center;
+  justify-content: center;
+  color:white;
+  cursor: pointer;
+}
+.contact-c{
+  display: flex;
+  justify-content:space-around;
+}
+.footer-bottom,.line-show,.logos,.finish{
+  background-color: rgb(51, 51, 56);
+}
+.nenu{
+  padding-top: 25px;
+}
+.luck{
+  font-size: 12px;
+  line-height: 1.1;
+  font-weight: 400;
+  letter-spacing: 0.1px;
+  text-transform: uppercase;
+  margin: 0px 0px 20px;
+  color: rgb(165, 165, 165);
+}
+.okay{
+  font-size: 11px;
+    color: rgb(127, 127, 127);
+}
+.line-show{
+  display: flex;
+  align-items: center;
+  padding:30px 20px;
+}
+.line{
+  flex-grow: 1;
+  color:white;
+}
+.line-image{
+  padding-left:15px;
+  padding-right:15px;
+}
+.logos{
+  display:flex;
+  padding:0px 20px;
+  justify-content: center;
+}
+.logo-s{
+  width:37px;
+  height:37px;
+  margin: 10px 10px;
+  border-radius: 30px;
+}
+.finish{
+  padding: 30px;
+    font-size: 11px;
+    color: rgb(102, 102, 102);
+    text-align: center;
+}
